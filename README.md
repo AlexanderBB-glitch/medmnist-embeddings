@@ -1,10 +1,12 @@
 Medmnist-Embeddings 
 
-Pretrained models' embeddings work moderately well for medical image classification. The upside is that they don't require much labeled data compared to other models.
+How well do pretrained models' embeddings work for medical image classification, and how much labeled data do they need? 
+Work in progress.
 
-The train dataset size is 4708
-The val dataset size is 524
-The test dataset size is 624
+##Data
+-The train dataset size is 4708
+-The val dataset size is 524
+-The test dataset size is 624
 
 A label with 0 is classified as a normal image.
 A label with 1 is classified as a pneumonia image.
