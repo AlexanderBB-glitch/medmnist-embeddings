@@ -25,7 +25,7 @@ Labels
 | --- | --- | --- | --- | --- |
 | Always guess pneumonia | - | 0.5 | 0.5 | 0.625 |
 | Logistic regression | 1 | 0.9913 | 0.9239 | 0.8478 |
-| kNN |  |  |  |  |
+| kNN | 5 | - | - | 0.9523 |
 
 
 
