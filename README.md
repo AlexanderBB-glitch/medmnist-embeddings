@@ -4,6 +4,10 @@ How well do pretrained models' embeddings work for medical image classification,
 **Work in progress.**
 
 ## Data
+
+**License: CC BY 4.0**
+**Credit: MedMNIST: Yang et al., "MedMNIST v2," Scientific Data, 2023.**
+
 Dataset: PneumoniaMNIST (28×28 grayscale chest X-rays)
 
 - The train dataset size is 4708
@@ -13,5 +17,3 @@ Dataset: PneumoniaMNIST (28×28 grayscale chest X-rays)
 - A label with 0 is classified as a normal image.
 - A label with 1 is classified as a pneumonia image.
 
-- License: CC BY 4.0
-- Credit: MedMNIST: Yang et al., "MedMNIST v2," Scientific Data, 2023.
