@@ -39,6 +39,7 @@ The model that used the Logistic Regression did much better with an accuracy of 
 Next step: Week 2 tests embeddings from pretrained models.
 
 ## Repo layout
+'''
 medmnist-embeddings/
 ├── learning/                  # Learning Notebooks
 │   ├── day01_python_basics.ipynb
@@ -51,3 +52,4 @@ medmnist-embeddings/
 ├── figures/               # Generated figures, plots, and evaluation tables
 │   └── grid.png
 ├── README.md              # Project overview and documentation
+'''
