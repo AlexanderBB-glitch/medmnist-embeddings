@@ -5,8 +5,8 @@ How well do pretrained models' embeddings work for medical image classification,
 
 ## Data
 
-**License: CC BY 4.0**
-**Credit: MedMNIST: Yang et al., "MedMNIST v2," Scientific Data, 2023.**
+- **License: CC BY 4.0**
+- **Credit: MedMNIST: Yang et al., "MedMNIST v2," Scientific Data, 2023.**
 
 Dataset: PneumoniaMNIST (28×28 grayscale chest X-rays)
 
