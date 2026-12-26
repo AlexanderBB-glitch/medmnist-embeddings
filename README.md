@@ -1,6 +1,6 @@
-Medmnist-Embeddings 
+# medmnist-embeddings
 
-How well do pretrained models' embeddings work for medical image classification, and how much labeled data do they need?\ 
+How well do pretrained models' embeddings work for medical image classification, and how much labeled data do they need?
 Work in progress.
 
 ## Data
