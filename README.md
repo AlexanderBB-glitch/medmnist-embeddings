@@ -1,7 +1,7 @@
 # medmnist-embeddings
 
-How well do pretrained models' embeddings work for medical image classification, and how much labeled data do they need?
-** Work in progress. **
+How well do pretrained models' embeddings work for medical image classification, and how much labeled data do they need?             
+**Work in progress.**
 
 ## Data
 Dataset: PneumoniaMNIST (28×28 grayscale chest X-rays)
