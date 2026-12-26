@@ -24,8 +24,8 @@ Labels
 | Model | Setting chosen | Val AUC | Test AUC | Test accuracy |
 | --- | --- | --- | --- | --- |
 | Always guess pneumonia | - | 0.5 | 0.5 | 0.625 |
-| Logistic regression | 1 | 0.9913 | 0.9239 | 0.8478 |
-| kNN | 5 | - | - | 0.9523 |
+| Logistic regression | C = 1 | 0.9913 | 0.9239 | 0.8478 |
+| kNN | k = 5 | - | - | 0.8253 |
 
 
 
@@ -33,7 +33,9 @@ Labels
 
 ![X-ray grid](figures/grid.png)
 
-The model that used the Logistic Regression did much better with an accuracy of 84.78% and an AUC of 0.9239. The model that guessed pneumonia every single time had a surprisingly high accuracy of 62.5% but looking at the AUC which was 0.5, we can see that it was only because the dataset had a large number of pneumonia positive images. However, the kNN model had the highest accuracy with a test accuracy of 95.23%
+28x28 pixel chest x-ray images. The top row contains normal chest x-rays while the bottom row contains pneumonia positive chest x-rays
+
+The model that used the Logistic Regression did much better with an accuracy of 84.78% and an AUC of 0.9239. The model that guessed pneumonia every single time had a surprisingly high accuracy of 62.5% but looking at the AUC which was 0.5, we can see that it was only because the dataset had a large number of pneumonia positive images. The kNN model came in a close second with a test accuracy of 82.53% which makes sense because
 
 Next step: Week 2 tests embeddings from pretrained models.
 
