@@ -40,17 +40,13 @@ Next step: tests embeddings from pre-trained models.
 
 ## Repo layout
 medmnist-embeddings/
-├── learning/                  # Raw and processed datasets
+├── learning/                  # Learning Notebooks
 │   ├── day01_python_basics.ipynb
-│   └── day01_python_basics.ipynb
-├── notebooks/             # Jupyter notebooks for exploration & experiments
-│   └── 01_model_tuning.ipynb
-├── results/               # Generated figures, plots, and evaluation tables
-│   └── accuracy_plot.png
-├── src/                   # Core source code
-│   ├── __init__.py
-│   ├── data_loader.py     # Data preprocessing scripts
-│   └── model.py           # Model definitions and training logic
-├── .gitignore             # Files and folders to exclude from Git
+│   └── day02_python.ipynb
+│   └── day03_numpy.ipynb
+├── notebooks/             # Colab notebooks for exploration & experiments
+│   └── day05_medmnist.ipynb
+│   └── day06_baselines.ipynb
+├── figures/               # Generated figures, plots, and evaluation tables
+│   └── grid.png
 ├── README.md              # Project overview and documentation
-└── requirements.txt       # Python dependencies
