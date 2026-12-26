@@ -34,9 +34,9 @@ Labels
 <img width="640" height="480" alt="grid" src="https://github.com/user-attachments/assets/31e80e9b-9248-4da7-bef3-6ba8de69c565" />
 
 
-The model that used the Logistic Regression did much better with an accuracy of 84.78% and an AUC of 0.9239. The model that guess pneumonia every single time had a surprisingly high accuracy of 62.5% but looking at the AUC which was 0.5, we can see that it was only because the dataset had a large number of pneumonia positive images. 
+The model that used the Logistic Regression did much better with an accuracy of 84.78% and an AUC of 0.9239. The model that guessed pneumonia every single time had a surprisingly high accuracy of 62.5% but looking at the AUC which was 0.5, we can see that it was only because the dataset had a large number of pneumonia positive images. However, the kNN model had the highest accuracy with a test accuracy of 95.23%
 
-Next step: tests embeddings from pre-trained models.
+Next step: Week 2 tests embeddings from pretrained models.
 
 ## Repo layout
 medmnist-embeddings/
