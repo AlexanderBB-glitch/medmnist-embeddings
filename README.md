@@ -17,6 +17,5 @@ Labels
 - A label with 0 is classified as a normal image.
 - A label with 1 is classified as a pneumonia image.
 
-<br />
-- **License:** CC BY 4.0
-- **Credit:** MedMNIST: Yang et al., "MedMNIST v2," Scientific Data, 2023.
+**License:** CC BY 4.0                                                                                                               
+**Credit:** MedMNIST: Yang et al., "MedMNIST v2," Scientific Data, 2023.
