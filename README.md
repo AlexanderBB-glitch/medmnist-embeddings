@@ -33,9 +33,9 @@ Labels
 
 ![X-ray grid](figures/grid.png)
 
-- These are 28 X 28 pixel chest x-ray images. The top row contains normal chest x-rays while the bottom row contains pneumonia positive chest x-rays
+*These are 28 X 28 pixel chest x-ray images. The top row contains normal chest x-rays while the bottom row contains pneumonia positive chest x-rays*
 
-The model that used the Logistic Regression did much better with an accuracy of 84.78% and an AUC of 0.9239. The model that guessed pneumonia every single time had a surprisingly high accuracy of 62.5% but looking at the AUC which was 0.5, we can see that it was only because the dataset had a large number of pneumonia positive images. The kNN model came in a close second with a test accuracy of 82.53% which makes sense because it treats every feature equally when measuring local distance, whereas logistic regression learns global weights that ignore noisy features and generalize better in high dimensions.
+The model that used the Logistic Regression did much better with an accuracy of 84.78% and an AUC of 0.9239. The model that guessed pneumonia every single time had a surprisingly high accuracy of 62.5% but looking at the AUC which was 0.5, we can see that it was only because the dataset had a large number of pneumonia positive images. The kNN model came in a close second with a test accuracy of 82.53%, possibly because it treats every feature equally when measuring local distance, whereas logistic regression learns global weights that ignore noisy features and might generalize better in high dimensions.
 
 Next step: Week 2 tests embeddings from pretrained models.
 
@@ -50,7 +50,7 @@ medmnist-embeddings/
 ├── notebooks/             # Colab notebooks for exploration & experiments
 │   └── day05_medmnist.ipynb
 │   └── day06_baselines.ipynb
-├── figures/               # Generated figures, plots, and evaluation tables
+├── figures/               # Generated figures
 │   └── grid.png
 ├── README.md              # Project overview and documentation
 ```
