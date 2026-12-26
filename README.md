@@ -23,8 +23,8 @@ Labels
 
 | Model | Setting chosen | Val AUC | Test AUC | Test accuracy |
 | --- | --- | --- | --- | --- |
-| Always guess pneumonia |  |  |  |  |
-| Logistic regression |  |  |  |  |
+| Always guess pneumonia | - | 0.5 | 0.5 | 0.625 |
+| Logistic regression | 1 | 0.9913 | 0.9239 | 0.8478 |
 | kNN |  |  |  |  |
 
 
