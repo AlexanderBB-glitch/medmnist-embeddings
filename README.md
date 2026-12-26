@@ -3,7 +3,7 @@ Medmnist-Embeddings
 How well do pretrained models' embeddings work for medical image classification, and how much labeled data do they need? 
 - Work in progress.
 
-# Data
+## Data
 Dataset: PneumoniaMNIST (28×28 grayscale chest X-rays)
 
 - The train dataset size is 4708
